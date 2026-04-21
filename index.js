@@ -14,7 +14,7 @@ app.use(cors());
 app.use(bodyParser.json());
 
 // Dummy user
-const users = [{ username: "Shobhit Saxena", password: "54321" }];
+const users = [{ username: "Rohit Gupta", password: "6969" }];
 
 // Todo storage
 let todos = [];
@@ -30,7 +30,7 @@ app.post("/login", (req, res) => {
   if (user) {
     res.json({
       success: true,
-      token: "mytoken123",
+      token: "mytoken6969",
     });
   } else {
     res.json({
@@ -42,7 +42,7 @@ app.post("/login", (req, res) => {
 
 //  GET TODOS
 app.get("/todos", (req, res) => {
-  if (req.headers.authorization !== "mytoken123") {
+  if (req.headers.authorization !== "mytoken6969") {
     return res.status(401).send("Unauthorized");
   }
 
@@ -51,7 +51,7 @@ app.get("/todos", (req, res) => {
 
 //  ADD TODO
 app.post("/todos", (req, res) => {
-  if (req.headers.authorization !== "mytoken123") {
+  if (req.headers.authorization !== "mytoken6969") {
     return res.status(401).send("Unauthorized");
   }
 
@@ -72,7 +72,7 @@ app.post("/todos", (req, res) => {
 
 //  DELETE TODO
 app.delete("/todos/:id", (req, res) => {
-  if (req.headers.authorization !== "mytoken123") {
+  if (req.headers.authorization !== "mytoken6969") {
     return res.status(401).send("Unauthorized");
   }
 
@@ -85,7 +85,7 @@ app.delete("/todos/:id", (req, res) => {
 
 //  UPDATE TODO
 app.put("/todos/:id", (req, res) => {
-  if (req.headers.authorization !== "mytoken123") {
+  if (req.headers.authorization !== "mytoken6969") {
     return res.status(401).send("Unauthorized");
   }
 
@@ -98,6 +98,6 @@ app.put("/todos/:id", (req, res) => {
 });
 
 //  SERVER START
-app.listen(5000, () => {
-  console.log("Server running on http://localhost:5000");
+app.listen(3000, () => {
+  console.log("Server running on http://localhost:3000");
 });
